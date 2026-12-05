@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Quartz 5</title>
+      <link>https://jmkeh.com</link>
+      <description>Last 10 notes on Quartz 5</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>index</title>
+    <link>https://jmkeh.com/</link>
+    <guid>https://jmkeh.com/</guid>
+    <description><![CDATA[ Hello! My name is Josh! This site is still under construction! I hope to see you again soon!. ]]></description>
+    <pubDate>Sat, 05 Dec 2026 22:55:33 GMT</pubDate>
+  </item><item>
+    <title>Tag Index</title>
+    <link>https://jmkeh.com/tags/</link>
+    <guid>https://jmkeh.com/tags/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sat, 05 Dec 2026 23:07:30 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
